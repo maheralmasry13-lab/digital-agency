@@ -9,6 +9,7 @@
     height: 449px;
     background-color: #8EADD53D !important;
     filter: blur(306px) !important;
+    z-index: 4;
 }
 .background{
     background-color: #F6F6F6 !important;
